@@ -1,3 +1,5 @@
+// This file was modified by the MoonOpenRaster project from Milky2018/svg 0.6.1.
+
 ///|
 fn filter_source_alpha(source : Image) -> Image {
   let result = Image::new(source.width, source.height)

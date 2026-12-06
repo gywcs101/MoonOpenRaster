@@ -1,3 +1,6 @@
+// This file was modified by the MoonOpenRaster project from Milky2018/svg 0.6.1.
+// The turbulence entry point originated in filter_render.mbt and was moved and rewritten.
+
 ///|
 priv struct NoiseLattice {
   permutation : FixedArray[Int32]

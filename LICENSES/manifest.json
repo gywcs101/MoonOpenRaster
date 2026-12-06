@@ -199,7 +199,186 @@
       "license_file": "LICENSES/Milky2018-svg-LICENSE",
       "source": "https://github.com/Milky2018/svg",
       "notice_file": "LICENSES/Milky2018-svg-NOTICE",
-      "notice_sha256_lf": "d7a97121d1bcde0b13a2966173deeabb1d73ba367ddbc3a4548f877e120aa08f"
+      "notice_sha256_lf": "d7a97121d1bcde0b13a2966173deeabb1d73ba367ddbc3a4548f877e120aa08f",
+      "source_distribution": {
+        "directory": "internal/svg",
+        "upstream_archive": "https://download.mooncakes.io/user/Milky2018/svg/0.6.1.zip",
+        "upstream_archive_sha256": "d6f1b398b0cfb6986d1365d155b2dbe7b3d9fdca647906a949d15bb33f00934e",
+        "modification_notice": "// This file was modified by the MoonOpenRaster project from Milky2018/svg 0.6.1.",
+        "upstream_files": {
+          "api.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "e1bb2730d55101173561342504d9f8503dc9358f7b638fbaf237fed6de475301"
+          },
+          "attribute_parser.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "be59f30ad362c040ccb4f71c6beed584d8d733b9fc743f5507947b50525c206b"
+          },
+          "bitmap_text.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "21700ffbe65eb01be7220e8ff5d4c431a74aca83482fe925eeeab9a2e93caccb"
+          },
+          "clip_mask_render.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "ada06d52aed55d4bc929c1e20e3f52428b874a8d1d589aa8099de520ce89e7e4"
+          },
+          "color_sink.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "aafc85fa4b7bc58497657a8a93c9fbca91177c51fea027819be456a38af9d59b"
+          },
+          "compositing.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "bb91db22bd49118fd3425325ee2c6905700652fffd27f78161ab38f1b6457ca1"
+          },
+          "coverage_raster.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "b6cff00af5c6fa5670d9babedb508eb6edb55c16ee888c38527d69604bdc0e04"
+          },
+          "css_animation.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "096082c1f2189915603ed5f9024a03457c070fa91554c7e66ce0a976c5fc937c"
+          },
+          "css_stylesheet.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "58d003474d455e5b5adb09696eade7fae7ed032f4f750c9a1000ae13ebb7203e"
+          },
+          "effects_parser.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "240f9853cfcf3e0bb65f0b0368e788dfcab96a64ef0af79efe3f191c99635e69"
+          },
+          "effects_resources.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "02af9ee618cb4b39d3a3640b4a0edb95b015ba1321152baff97d8a271e2e2f17"
+          },
+          "external_svg_resources.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "281514dcb7c17305b1b0ea401d1e1a184a6f844c5f270c4d99d1ea0f9240e35a"
+          },
+          "filter_render.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "f915240ba5f7371636f68ec6d1fa28dd388c32fdb793b51401c7284b402d4d13"
+          },
+          "geometry_render.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "0c101013e3af0e53f467e984bc3e94d9d93ecd09959e528175b1f0dc35bd8546"
+          },
+          "gradient_parser.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "6865a3ef652b7b21f786e21d400d5bac3690c8fef117d07b2c0a31d11cf84ac7"
+          },
+          "image.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "9aebbf6c68e73250377c6b048370f8202b73e46bd7921c08c651bfcef7d54663"
+          },
+          "image_filters.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "4b969efeb6ed87896f2cf1ddb50377a6dce08e19e98724290b4fa15361a58473"
+          },
+          "image_render.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "64e287d6400255f2463f6d32122c8e56ed6ec2cf5b43aafefc326cc0b52e8759"
+          },
+          "marker_resources.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "f5bcea3e8b70bfb94ed4a501003d3eee0fdb4fa32fbf6607a794d5d74103a10f"
+          },
+          "moon.pkg": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "7e79f6d9a9b00ee1855552fca27f94b97e7bbc968a1744f3cfaa184d1bdfcc2f"
+          },
+          "paint_resource_parser.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "96f66eb7b0cd7581752636c0120ed030f2ab19b5f5b007eb2d50815d2c142d99"
+          },
+          "paint_resources.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "0792d98320026e76f948ab837d2cf9d544331b51aaeb2ae03caec17dcda86ff0"
+          },
+          "paint_server_render.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "46ba4f6c6425e72fed6c614b03491825a1c456862ababa1be83fe5d6a910ed2c"
+          },
+          "parser.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "b45151636cd2ed3842f9e26c02eb22ade469a2aeb8e66c2ce2d223ed99239589"
+          },
+          "path.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "6aa50c8cf431fdd9919e77852d1618c27ce07df824ccc51cc64f88d3f7638cd9"
+          },
+          "path_text_render.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "3f6677cfa665bfb3bf9dd8ad4cea720b232386671be94d7af4483d350b7abfe6"
+          },
+          "pattern_render.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "c807f5b5a023b214cf6ef7e0761681beaf5388b5ef197385315be12cb035ce9c"
+          },
+          "radial_gradient.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "2ce92d8b80e61473a577a7d1cbd38d86d8f96de310b53ed1f3b3b8157eb1fe1c"
+          },
+          "render_result.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "54199a78cdf3eb3c7e6675ff1c3ad04330b42b86d76ed0c07bbf23c301ef7d76"
+          },
+          "render_surface.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "f4be231e557945327c2ba267a9a52a8ca51ef19147fb903f12da0de6a7ff5400"
+          },
+          "scene.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "9b57dbfd17ebdccb09009b2f893bfdb7cd26377599acc462c5288896d1efba17"
+          },
+          "style.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "2bdae48eb907bd55c9a5276ff6e4477c18e8104549aca80a87aebef517ce22c4"
+          },
+          "style_property.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "c7550ef8babe2606e20498c162ab18d4d5da379ff3dcbebf80a612b9c3c6c75c"
+          },
+          "text_resource_loader.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "1a2f175a512a19b58df4512390a69851f0e61a238a4dd4f60796923e1ccb99e9"
+          },
+          "transform.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "8f78684a57889fa9f657c50232ea281496c587cad73d20449b91ab114a3559ff"
+          },
+          "turbulence.mbt": {
+            "status": "modified",
+            "upstream_file": "filter_render.mbt",
+            "upstream_sha256_lf": "f915240ba5f7371636f68ec6d1fa28dd388c32fdb793b51401c7284b402d4d13"
+          },
+          "types.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "3f12f4c0822b6bca45fc892cc48ff15ca9474d9d9418c0431b9e2d2124f5cde0"
+          },
+          "use_image_parser.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "f5737485ea6f65b7149b67f3d83502a0b672b80c0743589bbf7d08ca5067dafc"
+          },
+          "use_resources.mbt": {
+            "status": "modified",
+            "upstream_sha256_lf": "2000c11e089e60746d386f2e75727f46cf2d152d266e1fe24c9682985167e0e2"
+          },
+          "value_parser.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "7ff76ccbf21e188e8b36609ff5167784d945220d01ccf5327adcdc2dee5b66cb"
+          },
+          "xml_lowering.mbt": {
+            "status": "unchanged",
+            "upstream_sha256_lf": "04ac6d9c888a92fe509aa04cb0b793f4656e88748eea88139d221118c8869871"
+          }
+        },
+        "project_files": [
+          "README.md"
+        ],
+        "excluded_generated_files": [
+          "pkg.generated.mbti"
+        ]
+      }
     },
     {
       "module": "Milky2018/css",

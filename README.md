@@ -35,10 +35,10 @@ python scripts/serve_web.py
 
 ## 在 MoonBit 项目中使用
 
-Mooncakes 0.3.0 提供 8 位和 16 位图层编辑、受支持的静态 SVG 图层、归档内 SVG 引用、随稿字体及图片格式导入。网页工作台和示例文件随 GitHub 仓库提供。
+Mooncakes 0.3.1 提供 8 位和 16 位图层编辑、受支持的静态 SVG 图层、归档内 SVG 引用、随稿字体及图片格式导入。网页工作台和示例文件随 GitHub 仓库提供。
 
 ```sh
-moon add gywcs101/MoonOpenRaster@0.3.0
+moon add gywcs101/MoonOpenRaster@0.3.1
 ```
 
 在使用它的包的 `moon.pkg` 中添加导入：

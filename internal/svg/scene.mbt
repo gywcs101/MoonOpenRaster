@@ -1,3 +1,5 @@
+// This file was modified by the MoonOpenRaster project from Milky2018/svg 0.6.1.
+
 ///|
 fn compute_bounds(node : SVGNode, parent_transform : Transform) -> BoundingBox {
   let transform = parent_transform.multiply(node.transform)

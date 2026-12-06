@@ -5,3 +5,4 @@ node_modules/
 web/core.mjs
 web/core.js
 __pycache__/
+/internal/svg/pkg.generated.mbti

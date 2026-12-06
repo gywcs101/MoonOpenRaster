@@ -1,3 +1,5 @@
+// This file was modified by the MoonOpenRaster project from Milky2018/svg 0.6.1.
+
 ///|
 fn parse_clip_path_from_attrs(
   attrs : Array[(String, String)],

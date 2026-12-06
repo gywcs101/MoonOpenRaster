@@ -1,3 +1,5 @@
+// This file was modified by the MoonOpenRaster project from Milky2018/svg 0.6.1.
+
 ///|
 fn create_node_for_tag(tag_name : String) -> SVGNode {
   let node = match tag_name {

@@ -38,6 +38,26 @@ def _coverage(name, manifest):
     assert len(matches) == 1, f"Asset needs exactly one source/license mapping: {name}"
 
 
+def _check_source_distribution(component, names, read, *, archive):
+    source = component["source_distribution"]
+    prefix = source["directory"] + "/"
+    expected = set(source["upstream_files"]) | set(source["project_files"])
+    excluded = set(source["excluded_generated_files"])
+    actual = {name.removeprefix(prefix) for name in names if name.startswith(prefix) and not name.endswith("/")}
+    if not archive:
+        actual -= excluded
+    assert actual == expected, f"Renderer source inventory mismatch: missing {expected - actual}, unexpected {actual - expected}"
+    for name, entry in source["upstream_files"].items():
+        path = prefix + name
+        data = read(path)
+        if entry["status"] == "modified":
+            first_line = data.decode("utf-8").splitlines()[0:1]
+            assert first_line == [source["modification_notice"]], f"Missing per-file modification notice: {path}"
+        else:
+            assert entry["status"] == "unchanged", f"Invalid source status: {path}"
+            assert text_hash(data) == entry["upstream_sha256_lf"], f"Upstream file changed without a modification declaration: {path}"
+
+
 def validate_tree(root=ROOT):
     manifest = json.loads((root / "LICENSES/manifest.json").read_text(encoding="utf-8"))
     for name in _referenced_files(manifest):
@@ -67,6 +87,10 @@ def validate_tree(root=ROOT):
     # If installed sources are available, compare the actual upstream license,
     # resolved version and any upstream NOTICE with the distributed copies.
     for component in manifest["runtime_dependencies"]:
+        if "source_distribution" in component:
+            directory = root / component["source_distribution"]["directory"]
+            files = [p.relative_to(root).as_posix() for p in directory.rglob("*") if p.is_file()]
+            _check_source_distribution(component, files, lambda name: (root / name).read_bytes(), archive=False)
         directory = root / ".mooncakes" / component["module"]
         is_core = component["module"] == "moonbitlang/core"
         if is_core and shutil.which("moon"):
@@ -96,6 +120,10 @@ def validate_bundle(filename, web=False):
         assert _referenced_files(manifest) <= names, "Bundle omits one or more required license/notice files"
         for name in _referenced_files(manifest):
             assert archive.read(name) == (ROOT / name).read_bytes(), f"Stale bundle notice: {name}"
+        if not web:
+            for component in manifest["runtime_dependencies"]:
+                if "source_distribution" in component:
+                    _check_source_distribution(component, names, archive.read, archive=True)
         for name in names:
             assert not ({"node_modules", ".mooncakes", ".git"} & set(Path(name).parts)), f"Unexpected vendored/build content: {name}"
             if Path(name).suffix.lower() in BINARY_SUFFIXES:

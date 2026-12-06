@@ -4,7 +4,7 @@
 
 ## 引入与可运行示例
 
-模块名为 `gywcs101/MoonOpenRaster`。Mooncakes 0.3.0 提供 8 位及 16 位栅格和受支持的静态 SVG 编辑，包含归档内 SVG 引用和随稿字体支持。在自己的模块中运行 `moon add gywcs101/MoonOpenRaster@0.3.0`，再在包中添加 `import { "gywcs101/MoonOpenRaster" @ora }`。
+模块名为 `gywcs101/MoonOpenRaster`。Mooncakes 0.3.1 提供 8 位及 16 位栅格和受支持的静态 SVG 编辑，包含归档内 SVG 引用和随稿字体支持。在自己的模块中运行 `moon add gywcs101/MoonOpenRaster@0.3.1`，再在包中添加 `import { "gywcs101/MoonOpenRaster" @ora }`。
 
 以下 `examples/` 与 `web/` 路径的命令在克隆的 GitHub 仓库根目录运行；通过 Mooncakes 安装核心库不包含网页样例。
 
