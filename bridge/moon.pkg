@@ -4,6 +4,8 @@ import {
   "moonbitlang/core/encoding/base64",
 }
 
+pkgtype(kind: "foreign_library")
+
 options(
   link: { "js": { "exports": [ "request" ], "format": "esm" } },
 )
