@@ -30,6 +30,7 @@ def _referenced_files(manifest):
         for key in ["license_file", "notice_file", "additional_notice_file"]:
             if key in item:
                 files.add(item[key])
+        files.update(notice["file"] for notice in item.get("alternate_notices", []))
     return files
 
 
@@ -95,6 +96,11 @@ def validate_tree(root=ROOT):
         is_core = component["module"] == "moonbitlang/core"
         if is_core and shutil.which("moon"):
             directory = Path(shutil.which("moon")).resolve().parent.parent / "lib/core"
+        alternate_hashes = set()
+        for alternate in component.get("alternate_notices", []):
+            digest = text_hash((root / alternate["file"]).read_bytes())
+            assert digest == alternate["sha256_lf"], f"Upstream NOTICE changed: {alternate['file']}"
+            alternate_hashes.add(digest)
         if "notice_sha256_lf" in component:
             assert text_hash((root / component["notice_file"]).read_bytes()) == component["notice_sha256_lf"], component["module"]
         if not directory.is_dir():
@@ -109,7 +115,8 @@ def validate_tree(root=ROOT):
         notice = directory / "NOTICE"
         if notice.exists():
             assert "notice_file" in component, f"Missing upstream NOTICE: {component['module']}"
-            assert text_hash(notice.read_bytes()) == text_hash((root / component["notice_file"]).read_bytes()), component["module"]
+            included_hash = text_hash((root / component["notice_file"]).read_bytes())
+            assert text_hash(notice.read_bytes()) in {included_hash} | alternate_hashes, f"No matching distributed upstream NOTICE: {component['module']}"
     return manifest, count
 
 

@@ -184,13 +184,21 @@
     },
     {
       "module": "moonbitlang/core",
-      "version": "compiler-bundled (validated with moonc 0.10.20)",
+      "version": "compiler-bundled (validated with moonc 0.10.22 and 1.0.0-rc2)",
       "source": "https://github.com/moonbitlang/core",
       "license": "Apache-2.0",
       "license_file": "LICENSES/moonbitlang-core-LICENSE",
       "notice_file": "LICENSES/moonbitlang-core-NOTICE",
       "notice_scope": "Complete upstream NOTICE, including licenses/attributions of code adapted from other projects",
-      "notice_sha256_lf": "a20a618afc132a32e340f567fc2fb4296cfbefda7284422b6085afcd394e478d"
+      "notice_sha256_lf": "a20a618afc132a32e340f567fc2fb4296cfbefda7284422b6085afcd394e478d",
+      "alternate_notices": [
+        {
+          "file": "LICENSES/moonbitlang-core-1.0.0-rc2-NOTICE",
+          "sha256_lf": "ea653d03f1a8528128a650333f6cfb83f41165ce80e7d5689e7459d528714d52",
+          "version": "1.0.0-rc2",
+          "source": "https://cli.moonbitlang.com/cores/core-latest.zip"
+        }
+      ]
     },
     {
       "module": "Milky2018/svg",
